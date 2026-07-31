@@ -12,6 +12,7 @@
 	<property name="targetLocalDir" location="/xampp/htdocs/t-slot-cnc" />
 
 	<target name="localPhpDeploy">
+		<!-- http://localhost/t-slot-cnc/index.php -->
 		<mkdir dir="${targetLocalDir}"/>
 		<copy includeemptydirs="false" todir="${targetLocalDir}">
 			<fileset dir="${sourceDir}" excludes="**/*.gitignore, **/*.java"/>
